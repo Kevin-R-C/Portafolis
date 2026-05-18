@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacte</title><!--Titol de la pagina-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <section>
+            <nav><!--Menu de navegacio superior(capçalera)-->
+    <table border="1">
+        <tr>
+            <td>Kevin Ruiz</td>
+            <td><a href="./index.html">Inici</a></td>
+            <td><a href="./contacte.html">Contacte</a></td>
+        </tr>
+    </table>
+            </nav>
+        </section>
+    </header>
+    <main><!--Cos-->
+        <section class="seccio-contingut">
+            <h1>Contacte</h1><!--El formulari per contactar amb el propietari-->
+         <form action="#" method="post">
+         <label for="nom_basic">Nom (obligatori):</label><!--el nom-->
+            <input type="text" id="nom_basic" name="nom_basic"><br><br>
+        
+            <label for="cognom">Cognom (obligatori):</label><!--el cognom-->
+            <input type="text" id="cognom" name="cognom"><br><br>
+
+            <label for="empresa">Empresa (opcional):</label><!--la empresa-->
+            <input type="text" id="empresa" name="empresa"><br><br>
+
+            <label for="telefon">Telèfon (obligatori):</label><!--el telefon-->
+            <input type="text" id="telefon" name="telefon"><br><br>
+
+            <label for="email">Correu electrònic (obligatori):</label><!--el correu electronic-->
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="missatge">Missatge (obligatori):</label><!--un missatge-->
+            <textarea id="missatge" name="missatge" rows="5"></textarea><br><br>
+            <!--el boto per enviar-->
+            <button type="submit">Enviar</button> <!--el boto de enviar-->
+            <button type="reset">Netejar</button> <!--el boto de netejar-->
+            </form>
+        </section>
+    </main>
+    <footer><!--El correu, el copyright i la pagina de contacte(peu de pagina)-->
+        <section>kruiz@inscaparrella.cat</section>
+        <section><p>&copy; Copyright per Kevin Ruiz Cañizares</p></section>
+    </footer>
+</body>
+</html>

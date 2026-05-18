@@ -1,0 +1,239 @@
+
+/* VARIABLES*/
+
+
+:root {
+
+    --color-kevin-primari: #243b55;
+    --color-kevin-secundari: #ff9f1c;
+    --color-kevin-fons: #e6ecf2;
+    --color-kevin-caixa: #ffffff;
+    --color-kevin-text: #1a1a1a;
+
+    --mida-kevin-titol: 2rem;
+    --mida-kevin-text: 1rem;
+    --mida-kevin-petit: 0.85rem;
+
+    --espai-kevin-gran: 3rem;
+    --espai-kevin-mitja: 1.5rem;
+    --espai-kevin-petit: 0.8rem;
+}
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ESTIL GENERAL */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-kevin-fons);
+    color: var(--color-kevin-text);
+}
+
+
+
+/* HEADER */
+
+
+header {
+    background-color: var(--color-kevin-primari);
+    padding: var(--espai-kevin-mitja);
+}
+
+/* Flex per separar nom i menu */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav table {
+    width: 100%;
+}
+
+nav td:first-child {
+    color: var(--color-kevin-caixa);
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-kevin-caixa);
+}
+
+nav a:hover {
+    color: var(--color-kevin-secundari);
+}
+
+
+/* MAIN GENERAL */
+
+
+main {
+    padding: var(--espai-kevin-gran);
+}
+
+
+/* SECCIÓ INICI */
+
+
+.seccio-inici {
+    background-color: var(--color-kevin-caixa);
+    padding: var(--espai-kevin-gran);
+    border-radius: var(--espai-kevin-mitja);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.seccio-inici img {
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.seccio-inici article {
+    width: 60%;
+}
+
+.seccio-inici article:first-child {
+    font-size: var(--mida-kevin-titol);
+    font-weight: bold;
+    margin-bottom: var(--espai-kevin-mitja);
+}
+
+
+
+/* BOTONS */
+
+.seccio-botons {
+    margin-top: var(--espai-kevin-gran);
+    text-align: center; /* Centra el grup de botons */
+}
+
+.seccio-botons article {
+    display: inline-block; /* Aixo els fique al costat */
+    margin: 5px; /* Un petit margue perque no estiguin junts */
+    vertical-align: middle;
+}
+
+.seccio-botons a {
+    display: inline-block;
+    padding: var(--espai-kevin-petit) var(--espai-kevin-mitja);
+    background-color: var(--color-kevin-primari);
+    color: var(--color-kevin-caixa);
+    border-radius: var(--espai-kevin-petit);
+    text-decoration: none;
+}
+
+.seccio-botons a:hover {
+    background-color: var(--color-kevin-secundari);
+}
+
+
+
+/* SECCIONS GENERALS */
+
+
+.seccio-contingut {
+    background-color: var(--color-kevin-caixa);
+    padding: var(--espai-kevin-gran);
+    margin-top: var(--espai-kevin-gran);
+    border-radius: var(--espai-kevin-mitja);
+    text-align: center;
+}
+
+h1 {
+    font-size: var(--mida-kevin-titol);
+    margin-bottom: var(--espai-kevin-mitja);
+    border-bottom: 3px solid var(--color-kevin-secundari);
+    display: inline-block;
+    padding-bottom: var(--espai-kevin-petit);
+}
+
+
+
+/* FORMULARI */
+
+
+form {
+    max-width: 600px;
+    margin: auto;
+    margin-top: var(--espai-kevin-gran);
+    background-color: var(--color-kevin-caixa);
+    padding: var(--espai-kevin-gran);
+    border-radius: var(--espai-kevin-mitja);
+}
+
+input, textarea {
+    width: 100%;
+    padding: var(--espai-kevin-petit);
+    margin-top: var(--espai-kevin-petit);
+    margin-bottom: var(--espai-kevin-mitja);
+    border: 1px solid var(--color-kevin-primari);
+    border-radius: var(--espai-kevin-petit);
+}
+
+button {
+    padding: var(--espai-kevin-petit) var(--espai-kevin-mitja);
+    background-color: var(--color-kevin-primari);
+    color: var(--color-kevin-caixa);
+    border: none;
+    border-radius: var(--espai-kevin-petit);
+}
+
+button:hover {
+    background-color: var(--color-kevin-secundari);
+}
+
+
+
+/* FOOTER */
+
+
+footer {
+    margin-top: var(--espai-kevin-gran);
+    background-color: var(--color-kevin-primari);
+    color: var(--color-kevin-caixa);
+    padding: var(--espai-kevin-mitja);
+
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+/* RESPONSIVE */
+
+
+@media (max-width: 750px) {
+
+    .seccio-inici {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .seccio-inici article {
+        width: 100%;
+        margin-top: var(--espai-kevin-mitja);
+    }
+
+    .seccio-botons article {
+        display: block;
+        margin-bottom: var(--espai-kevin-petit);
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
